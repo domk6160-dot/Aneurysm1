@@ -1,0 +1,389 @@
+:root {
+    /* Colors & Effects */
+    --primary-color: #3498db;
+    --primary-glow: rgba(52, 152, 219, 0.4);
+    --background-dark: #2c3e50;
+    --sidebar-color: rgba(44, 62, 80, 0.95);
+    --content-bg: rgba(255, 255, 255, 0.05);
+    --button-color: linear-gradient(135deg, #3498db, #2980b9);
+    --button-hover: linear-gradient(135deg, #2980b9, #1f618d);
+    
+    /* Typography */
+    --font-main: 'Poppins', 'Sarabun', sans-serif;
+    --font-th: 'Sarabun', sans-serif;
+    --font-en: 'Poppins', sans-serif;
+    
+    /* Animation */
+    --transition: all 0.3s ease;
+}
+
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+}
+
+body {
+    font-family: var(--font-main);
+    background-image: url('img/pt1.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #ffffff;
+    display: flex;
+    min-height: 100vh;
+}
+
+/* =========================================
+   1. Sidebar & Main Layout 
+   ========================================= */
+.sidebar {
+    width: 280px;
+    background: var(--sidebar-color);
+    backdrop-filter: blur(15px);
+    border-right: 1px solid rgba(52, 152, 219, 0.3);
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    height: 100vh;
+    z-index: 100;
+}
+
+.sidebar-header {
+    padding: 30px 20px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-header img {
+    width: 80px;
+    border-radius: 15px;
+    margin-bottom: 10px;
+}
+
+.nav-menu {
+    padding: 20px 0;
+    flex-grow: 1;
+}
+
+.nav-item {
+    list-style: none;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    padding: 15px 25px;
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    transition: var(--transition);
+    border-left: 4px solid transparent;
+}
+
+.nav-link i {
+    width: 30px;
+    font-size: 1.1em;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: white;
+    background: rgba(52, 152, 219, 0.2);
+    border-left: 4px solid var(--primary-color);
+}
+
+.main-wrapper {
+    margin-left: 280px;
+    width: calc(100% - 280px);
+    padding: 30px;
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    background: rgba(44, 62, 80, 0.6);
+    padding: 15px 25px;
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.content-card {
+    background: rgba(44, 62, 80, 0.8);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 30px;
+    border: 1px solid rgba(52, 152, 219, 0.2);
+    min-height: 70vh;
+}
+
+/* =========================================
+   2. Glassmorphism Forms (Login/Standalone)
+   ========================================= */
+.container {
+    width: 90%;
+    max-width: 850px;
+    margin: auto; 
+    background: rgba(20, 30, 48, 0.75); 
+    padding: 45px 50px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    animation: fadeIn 0.8s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+h1 {
+    font-family: var(--font-en);
+    font-size: 2.4em;
+    font-weight: 600;
+    margin-bottom: 8px;
+    letter-spacing: 0.5px;
+    background: linear-gradient(to right, #fff, #a2cfff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.header p {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 1.05em;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px 30px;
+}
+
+.form-group {
+    position: relative;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+label {
+    display: block;
+    font-size: 0.95em;
+    margin-bottom: 10px;
+    color: rgba(255, 255, 255, 0.9);
+    font-weight: 500;
+}
+
+/* =========================================
+   3. Inputs & Forms Layout (Dashboard)
+   ========================================= */
+.grid-row {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+.info-item {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* รวมดีไซน์พรีเมียมให้ฟอร์มทั้งหน้า Dashboard และ Glassmorphism */
+.form-input, 
+.form-control-custom {
+    width: 100%;
+    padding: 14px 18px;
+    background-color: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 10px;
+    color: #ffffff;
+    font-family: var(--font-th);
+    font-size: 1em;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.form-input:hover, 
+.form-control-custom:hover {
+    background-color: rgba(255, 255, 255, 0.09);
+}
+
+.form-input:focus, 
+.form-control-custom:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    background-color: rgba(52, 152, 219, 0.05);
+    box-shadow: 0 0 0 4px var(--primary-glow);
+}
+
+.form-input::placeholder, 
+.form-control-custom::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+select.form-input, 
+select.form-control-custom {
+    appearance: none;
+    -webkit-appearance: none;
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23ffffff' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M2 5l6 6 6-6'/%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 1.2rem center;
+    background-size: 1em;
+    cursor: pointer;
+}
+
+select.form-input option, 
+select.form-control-custom option {
+    background: #2c3e50;
+    color: #ffffff;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+    cursor: pointer;
+}
+
+hr {
+    grid-column: 1 / -1;
+    border: 0;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.1);
+    margin: 15px 0;
+}
+
+/* =========================================
+   4. Buttons & Helpers
+   ========================================= */
+.submit-btn {
+    width: 100%;
+    padding: 16px;
+    background: var(--button-color);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: var(--font-th);
+    font-size: 1.15em;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-top: 30px;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.submit-btn:hover {
+    background: var(--button-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(52, 152, 219, 0.4);
+}
+
+.submit-btn:active {
+    transform: translateY(1px);
+}
+
+.btn-primary {
+    background: var(--button-color);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.btn-primary:hover {
+    background: var(--button-hover);
+}
+
+.btn-secondary {
+    background: rgba(255,255,255,0.1);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.btn-secondary:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+.btn-logout {
+    color: #e74c3c;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.btn-logout:hover {
+    color: #ff7675;
+}
+
+.login-link {
+    text-align: center;
+    margin-top: 25px;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.95em;
+}
+
+.login-link a {
+    color: #6eb5ff;
+    text-decoration: none;
+    font-weight: 600;
+    margin-left: 5px;
+    transition: color 0.3s ease;
+}
+
+.login-link a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.error-box {
+    background-color: rgba(231, 76, 60, 0.15);
+    backdrop-filter: blur(5px);
+    color: #ff6b6b;
+    padding: 15px 20px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    border-left: 5px solid #e74c3c;
+    border-right: 1px solid rgba(231, 76, 60, 0.3);
+    border-top: 1px solid rgba(231, 76, 60, 0.3);
+    border-bottom: 1px solid rgba(231, 76, 60, 0.3);
+}
+
+.error-box p {
+    margin: 5px 0;
+    padding: 0;
+    font-size: 0.95em;
+    text-align: left;
+}
+
+/* =========================================
+   5. Responsive Design
+   ========================================= */
+@media (max-width: 768px) {
+    .sidebar { width: 70px; }
+    .sidebar span, .sidebar-header h5 { display: none; }
+    .main-wrapper { margin-left: 70px; width: calc(100% - 70px); }
+    
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+    .container {
+        padding: 30px 25px;
+        margin: 20px auto;
+    }
+    h1 { font-size: 2em; }
+}

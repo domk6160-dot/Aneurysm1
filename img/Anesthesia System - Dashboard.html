@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<!-- saved from url=(0039)http://localhost/hospital/info/info.php -->
+<html lang="th"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anesthesia System - Dashboard</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link href="./Anesthesia System - Dashboard_files/css2" rel="stylesheet">
+    <link rel="stylesheet" href="./Anesthesia System - Dashboard_files/all.min.css">
+
+    <link rel="stylesheet" href="./Anesthesia System - Dashboard_files/style.css">
+<style>
+        @font-face {
+            font-family: 'NotoSans_online_security'; 
+            src: url(chrome-extension://llbcnfanfmjhpedaedhbcnpgeepdnnok/assets/fonts/noto-sans-regular.woff);
+        }
+
+        @font-face {
+            font-family: 'NotoSans_medium_online_security'; 
+            src: url(chrome-extension://llbcnfanfmjhpedaedhbcnpgeepdnnok/assets/fonts/noto-sans-medium.ttf);
+        }
+
+        @font-face {
+            font-family: 'NotoSans_bold_online_security'; 
+            src: url(chrome-extension://llbcnfanfmjhpedaedhbcnpgeepdnnok/assets/fonts/noto-sans-bold.woff);
+        }
+
+        @font-face {
+            font-family: 'NotoSans_semibold_online_security'; 
+            src: url(chrome-extension://llbcnfanfmjhpedaedhbcnpgeepdnnok/assets/fonts/noto-sans-semibold.ttf);
+        }
+</style></head>
+
+<body>
+    <nav class="sidebar">
+        <div class="sidebar-header">
+            <img src="./Anesthesia System - Dashboard_files/pt2.png" alt="Logo">
+            <h5>Aneurysm Registry</h5>
+        </div>
+
+        <ul class="nav-menu">
+            <li class="nav-item">
+                <a href="http://localhost/hospital/dashboard.php" class="nav-link &lt;br /&gt;
+&lt;b&gt;Warning&lt;/b&gt;:  Undefined variable $page in &lt;b&gt;C:\xampp3\htdocs\hospital\info\info.php&lt;/b&gt; on line &lt;b&gt;26&lt;/b&gt;&lt;br /&gt;
+">
+                    <i class="fa-solid fa-chart-line"></i> <span>Dashboard</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="http://localhost/hospital/info/info.php?p=regis" class="nav-link &lt;br /&gt;
+&lt;b&gt;Warning&lt;/b&gt;:  Undefined variable $page in &lt;b&gt;C:\xampp3\htdocs\hospital\info\info.php&lt;/b&gt; on line &lt;b&gt;31&lt;/b&gt;&lt;br /&gt;
+">
+                    <i class="fa-solid fa-user-plus"></i> <span>ลงทะเบียนผู้ป่วย</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="http://localhost/hospital/info/info.php" class="nav-link">
+                    <i class="fa-solid fa-circle-info"></i>
+                    <span>ข้อมูลทั่วไป</span>
+                </a>
+            </li>
+        </ul>
+
+        <div class="sidebar-footer">
+            <a href="http://localhost/hospital/info/logout.php" class="btn-logout">
+                <i class="fa-solid fa-right-from-bracket"></i> <span>ออกจากระบบ</span>
+            </a>
+        </div>
+    </nav>
+
+    <div class="main-wrapper">
+        <header class="top-bar">
+            <div>
+                <span>ยินดีต้อนรับ: <strong>พยาบาล</strong></span>
+                <span class="badge bg-primary ms-2" style="font-size: 0.7em;">ขั้นสูง</span>
+            </div>
+            <div>
+                <i class="fa-regular fa-calendar-days me-2"></i>
+                03/04/2569            </div>
+        </header>
+
+        <section class="content-card">
+            <div class="info-container">
+                <form id="infoForm" action="http://localhost/hospital/info/save_info.php" method="POST">
+
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+                        <div>
+                            <h2 style="margin:0; color: #ffffff;"><i class="fa-solid fa-id-card me-2 text-primary"></i> ข้อมูลทั่วไปผู้ป่วย</h2>
+                            <small class="text-muted">กรุณาตรวจสอบข้อมูลให้ถูกต้องก่อนบันทึก</small>
+                        </div>
+                        <div class="action-buttons">
+                            <button type="reset" class="btn-secondary" fdprocessedid="b39uwc">
+                                <i class="fa-solid fa-rotate-left me-2"></i> ล้างค่า
+                            </button>
+                            <button type="submit" class="btn-primary" fdprocessedid="zdahng">
+                                <i class="fa-solid fa-save me-2"></i> บันทึกข้อมูล
+                            </button>
+                        </div>
+                    </div>
+
+                    <hr class="divider">
+
+                    <div class="info-grid">
+                        <div class="info-section-title">
+                            <i class="fa-solid fa-user-tag me-2"></i> ข้อมูลระบุตัวตน (Identification)
+                        </div>
+
+                        <div class="grid-row">
+                            <div class="info-item">
+                                <label>Hospital Number (HN) <span class="text-danger">*</span></label>
+                                <input type="text" name="hn" class="form-control-custom" placeholder="เช่น 67-000123" required="" fdprocessedid="1ttm0q">
+                            </div>
+                            <div class="info-item">
+                                <label>Admission Number (AN)</label>
+                                <input type="text" name="an" class="form-control-custom" placeholder="เช่น 67-9999" fdprocessedid="tdko2f">
+                            </div>
+                            <div class="info-item">
+                                <label>คำนำหน้า</label>
+                                <select name="gender" class="form-control-custom text-dark" fdprocessedid="uepm0n">
+                                    <option value="">-- เลือก --</option>
+                                    <option value="ด.ช.">ด.ช.</option>
+                                    <option value="ด.ญ.">ด.ญ.</option>
+                                    <option value="นาย">นาย</option>
+                                    <option value="นาง">นาง</option>
+                                    <option value="นางสาว">นางสาว</option>
+                                </select>
+                            </div>
+                            <div class="info-item">
+                                <label>ชื่อ</label>
+                                <input type="text" name="p_name" class="form-control-custom" placeholder="ชื่อ" required="" fdprocessedid="dht6k4">
+                            </div>
+                            <div class="info-item">
+                                <label>นามสกุล</label>
+                                <input type="text" name="p_name" class="form-control-custom" placeholder="นามสกุล" required="" fdprocessedid="qp56h4">
+                            </div>
+                        </div>
+
+                        <div class="grid-row">
+                            <div class="info-item">
+                                <label>วันที่มาถึง รพ.</label>
+                                <input type="date" name="admit_date" class="form-control-custom">
+                            </div>
+
+                            <div class="info-item">
+                                <label>วันที่จำหน่าย</label>
+                                <input type="date" name="discharge_date" class="form-control-custom">
+                            </div>
+
+                            <div class="info-item">
+                                <label>อายุ (ปี)</label>
+                                <input type="number" id="age_display" name="age" class="form-control-custom" readonly="" placeholder="อายุ" fdprocessedid="iuns6">
+                            </div>
+                        </div>
+
+                        <div class="grid-row">
+                            <div class="info-item">
+                                <label>เพศ</label>
+                                <select name="gender" class="form-control-custom" fdprocessedid="qkfdxp">
+                                    <option value="">-- เลือก --</option>
+                                    <option value="male">ชาย</option>
+                                    <option value="female">หญิง</option>
+                                    <option value="other">อื่นๆ</option>
+                                </select>
+                            </div>
+                            <div class="info-item">
+                                <label>สิทธิการรักษา</label>
+                                <select name="privilege" class="form-control-custom" fdprocessedid="6whgdt">
+                                    <option value="social">ประกันสังคมในเครือ</option>
+                                    <option value="social">ประกันสังคมนอกเครือ</option>
+                                    <option value="30baht">บัตรทองในเขต</option>
+                                    <option value="30baht">บัตรทองนอกเขต</option>
+                                    <option value="self">จ่ายเงินเอง</option>
+                                </select>
+                            </div>
+                
+            </div>
+        </div></form></div></section>
+        <br>
+        <section class="content-card">
+            <div class="info-container">
+                <form id="infoForm" action="http://localhost/hospital/info/save_info.php" method="POST"></form>
+
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <div>
+                        <h2 style="margin:0; color: #ffffff;"><i class="fa-solid fa-id-card me-2 text-primary"></i> ข้อมูลทั่วไปผู้ป่วย</h2>
+                        <small class="text-muted">กรุณาตรวจสอบข้อมูลให้ถูกต้องก่อนบันทึก</small>
+                    </div>
+                    <div class="action-buttons">
+                        <button type="reset" class="btn-secondary" fdprocessedid="xftoy9">
+                            <i class="fa-solid fa-rotate-left me-2"></i> ล้างค่า
+                        </button>
+                        <button type="submit" class="btn-primary" fdprocessedid="mj01du">
+                            <i class="fa-solid fa-save me-2"></i> บันทึกข้อมูล
+                        </button>
+                    </div>
+                </div>
+                <hr class="divider">
+                <div class="grid-row">
+
+                    <!-- วิธีมา -->
+                    <div class="info-item">
+                        <label>วิธีมาโรงพยาบาล</label>
+                        <select name="transportation" id="transportation" class="form-control-custom" required="" fdprocessedid="8cp394">
+                            <option value="">-- เลือก --</option>
+                            <option value="self">มาเอง</option>
+                            <option value="ems">EMS</option>
+                            <option value="refer">Refer</option>
+                        </select>
+                    </div>
+
+                    <!-- จังหวัด -->
+                    <div class="info-item" id="province_box" style="display:none;">
+                        <label>จังหวัด (Refer)</label>
+                        <select name="province" id="province" class="form-control-custom">
+                            <option value="">-- เลือกจังหวัด --</option>
+                            <option value="ตรัง">ตรัง</option>
+                            <option value="พัทลุง">พัทลุง</option>
+                            <option value="สตูล">สตูล</option>
+                            <option value="สงขลา">สงขลา</option>
+                            <option value="ปัตตานี">ปัตตานี</option>
+                            <option value="ยะลา">ยะลา</option>
+                            <option value="นราธิวาส">นราธิวาส</option>
+                        </select>
+                    </div>
+
+                    <!-- โรงพยาบาล -->
+                    <div class="info-item" id="hospital_box" style="display:none;">
+                        <label>โรงพยาบาลต้นทาง</label>
+                        <select name="hospital" id="hospital" class="form-control-custom">
+                            <option value="">-- เลือกโรงพยาบาล --</option>
+                        </select>
+                    </div>
+
+                </div>
+                <a href="http://localhost/hospital/info/ques.php" style="text-decoration: none;">
+                    <button type="button" class="btn-primary" fdprocessedid="oqeitij">
+                        ไปหน้าแบบสอบถาม <i class="fa-solid fa-chevron-right ms-2"></i>
+                    </button>
+                </a>
+            </div>
+
+
+    </section></div>
+    
+    
+    
+    <br>
+
+    
+
+    <script>
+        function calculateAge(dob) {
+            if (!dob) return;
+            const birthDate = new Date(dob);
+            const today = new Date();
+            let age = today.getFullYear() - birthDate.getFullYear();
+            const m = today.getMonth() - birthDate.getMonth();
+            if (m < 0 || (m === 0 && today.getDate() < birthDate.getDate())) {
+                age--;
+            }
+            document.getElementById('age_display').value = age;
+        }
+    </script>
+    
+
+
+
+
+<script>
+    const hospitals = {
+        "ตรัง": ["รพ.ตรัง", "รพ.ย่านตาขาว"],
+        "พัทลุง": ["รพ.พัทลุง", "รพ.ควนขนุน"],
+        "สตูล": ["รพ.สตูล", "รพ.ละงู"],
+        "สงขลา": ["รพ.สงขลา", "รพ.หาดใหญ่"],
+        "ปัตตานี": ["รพ.ปัตตานี"],
+        "ยะลา": ["รพ.ยะลา"],
+        "นราธิวาส": ["รพ.นราธิวาส"]
+    };
+
+    const transport = document.getElementById("transportation");
+    const provinceBox = document.getElementById("province_box");
+    const hospitalBox = document.getElementById("hospital_box");
+    const province = document.getElementById("province");
+    const hospital = document.getElementById("hospital");
+
+    transport.addEventListener("change", function() {
+        if (this.value === "refer") {
+            provinceBox.style.display = "block";
+            hospitalBox.style.display = "block";
+
+            province.required = true;
+            hospital.required = true;
+        } else {
+            provinceBox.style.display = "none";
+            hospitalBox.style.display = "none";
+
+            province.required = false;
+            hospital.required = false;
+
+            province.value = "";
+            hospital.innerHTML = '<option value="">-- เลือกโรงพยาบาล --</option>';
+        }
+    });
+
+    province.addEventListener("change", function() {
+        const selected = this.value;
+        hospital.innerHTML = '<option value="">-- เลือกโรงพยาบาล --</option>';
+
+        if (hospitals[selected]) {
+            hospitals[selected].forEach(h => {
+                const opt = document.createElement("option");
+                opt.value = h;
+                opt.textContent = h;
+                hospital.appendChild(opt);
+            });
+        }
+    });
+</script><span id="PING_IFRAME_FORM_DETECTION" style="display: none;"></span></body></html>
